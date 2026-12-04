@@ -1,0 +1,13 @@
+model,folds,balance,partial_auc_1pct,not_real_total,not_real_flagged,confirmed_real_total,confirmed_real_flagged,ambiguous_total,ambiguous_flagged,protected_total,protected_flagged,learning_rate,max_iter,max_leaf_nodes,min_samples_leaf,l2_regularization,max_bins,max_features,advanced,finalist
+boost_16,5,sqrt,0.62165295489395,7463,896,1183,0,69,1,1252,1,0.035,180,19,45,14.0,127,0.65,True,True
+boost_15,5,sqrt,0.6423222802074802,7463,917,1183,1,69,0,1252,1,0.12,250,13,45,0.5,31,0.85,True,True
+boost_59,5,undersample,0.6022239415394633,7463,555,1183,1,69,0,1252,1,0.035,180,13,15,14.0,255,0.65,True,True
+boost_55,5,undersample,0.5868213596837126,7463,386,1183,1,69,0,1252,1,0.085,330,31,45,14.0,63,0.65,True,True
+boost_26,5,inverse,0.6370674102353682,7463,1330,1183,2,69,0,1252,2,0.055,180,7,45,0.5,63,1.0,True,True
+boost_52,5,undersample,0.5954524529018403,7463,584,1183,2,69,0,1252,2,0.035,120,19,8,14.0,63,1.0,True,True
+boost_36,5,subtype,0.5703976990435423,7463,518,1183,2,69,2,1252,4,0.12,250,31,45,6.0,255,1.0,True,False
+boost_46,5,natural,0.6310116658593762,7463,888,1183,3,69,0,1252,3,0.12,180,13,28,2.0,31,1.0,True,True
+boost_04,5,oversample,0.6337483985106988,7463,879,1183,3,69,0,1252,3,0.085,180,7,8,2.0,127,0.85,True,True
+boost_39,5,subtype,0.6157237535174809,7463,821,1183,3,69,1,1252,4,0.12,180,19,28,14.0,63,0.85,True,False
+boost_33,5,subtype,0.5965281086936512,7463,1049,1183,4,69,0,1252,4,0.055,330,31,28,2.0,63,0.85,True,False
+boost_44,5,natural,0.6190106744016609,7463,1262,1183,4,69,1,1252,5,0.035,180,7,45,14.0,255,0.85,True,False

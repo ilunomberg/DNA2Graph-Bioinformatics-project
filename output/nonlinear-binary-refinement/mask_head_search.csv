@@ -1,0 +1,16 @@
+model,family,balance,inverse_regularization,partial_auc_1pct,not_real_total,not_real_flagged,confirmed_real_total,confirmed_real_flagged,ambiguous_total,ambiguous_flagged,protected_total,protected_flagged,finalist
+mask_head_06,mask,sqrt,0.001,0.5862822665393621,1590,180,256,1,15,1,271,2,True
+mask_head_11,mask,inverse,0.001,0.5871930844083258,1590,179,256,1,15,1,271,2,True
+mask_head_01,mask,natural,0.001,0.5834145314051984,1590,177,256,1,15,1,271,2,True
+mask_head_02,mask,natural,0.01,0.5827439548691495,1590,170,256,1,15,1,271,2,True
+mask_head_03,mask,natural,0.1,0.5706840732008344,1590,161,256,1,15,1,271,2,False
+mask_head_07,mask,sqrt,0.01,0.5751087121186942,1590,156,256,1,15,1,271,2,False
+mask_head_12,mask,inverse,0.01,0.5687901318190199,1590,144,256,1,15,1,271,2,False
+mask_head_10,mask,inverse,0.0001,0.5734690067105469,1590,141,256,1,15,1,271,2,False
+mask_head_08,mask,sqrt,0.1,0.5621380125814153,1590,131,256,1,15,1,271,2,False
+mask_head_05,mask,sqrt,0.0001,0.5681487107845384,1590,128,256,1,15,1,271,2,False
+mask_head_00,mask,natural,0.0001,0.5627980931368999,1590,117,256,1,15,1,271,2,False
+mask_head_04,mask,natural,1.0,0.5605227977945846,1590,115,256,1,15,1,271,2,False
+mask_head_13,mask,inverse,0.1,0.5542123810353492,1590,104,256,1,15,1,271,2,False
+mask_head_09,mask,sqrt,1.0,0.556406040973276,1590,95,256,1,15,1,271,2,False
+mask_head_14,mask,inverse,1.0,0.5497294311143548,1590,79,256,1,15,1,271,2,False

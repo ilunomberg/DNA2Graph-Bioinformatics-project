@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the cutoff changes what we keep</title>
+<style>
+  :root { color-scheme: light; --ink: #17233a; --muted: #506079; --teal: #04776f; --active: #ac4f24; --line: #dce5eb; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f8fa; color: var(--ink); font: 16px/1.53 "Segoe UI", Arial, sans-serif; }
+  main { max-width: 1080px; margin: auto; padding: 48px 36px 68px; }
+  h1, h2 { line-height: 1.14; letter-spacing: -.025em; }
+  h1 { font-size: clamp(2.15rem, 5vw, 3.65rem); margin: 0 0 15px; max-width: 19ch; }
+  h2 { font-size: 1.5rem; margin: 0 0 7px; }
+  p { margin: 0 0 14px; }
+  header p { max-width: 76ch; }
+  .muted, dt { color: var(--muted); }
+  .highlights { margin: 25px 0 28px; padding: 17px 19px; border-left: 4px solid var(--teal); background: #e8f4f2; }
+  .highlights p { margin: 0 0 8px; }
+  .highlights p:last-child { margin-bottom: 0; }
+  .table-scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums; background: white; }
+  th, td { padding: .62rem .72rem; border-bottom: 1px solid var(--line); }
+  th[scope=col], th[scope=colgroup] { background: #edf3f7; }
+  tbody th { font-weight: 600; }
+  .control { position: sticky; top: 0; z-index: 3; margin: 29px 0 14px; padding: 13px 15px;
+             display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .8rem;
+             background: #e7eef4; border: 1px solid #d5e0e8; border-radius: 8px; }
+  label { font-weight: 650; }
+  select { border: 1px solid #8595a8; border-radius: 5px; background: #fff; color: var(--ink);
+           font: inherit; padding: .35rem .65rem; min-height: 38px; }
+  a { color: #155878; }
+  .model { margin: 0 0 23px; padding: 23px 24px 20px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+  .chart-grid { display: grid; grid-template-columns: minmax(0, 1fr) 205px; align-items: center; gap: 10px; }
+  .chart { min-width: 0; height: 350px; }
+  .readout { margin: 0; padding: 14px 0 14px 16px; border-left: 1px solid var(--line); }
+  .readout div + div { margin-top: 12px; }
+  .readout dt { font-size: .92rem; }
+  .readout dd { margin: 0; font-size: 1.08rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .readout dd[data-value=not-real] { color: var(--active); }
+  summary { color: #155878; font-weight: 600; }
+  details[open] summary { margin-bottom: 10px; }
+  .evidence { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); }
+  .sr-only { height: 1px; width: 1px; clip-path: inset(100%); overflow: hidden; white-space: nowrap; position: absolute; }
+  @media (max-width: 720px) {
+    main { padding: 28px 14px 45px; }
+    .model { padding: 17px 12px 14px; }
+    .chart-grid { grid-template-columns: minmax(0, 1fr); }
+    .chart { height: 310px; }
+    .readout { padding: 8px 8px 16px; border-left: none; display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .readout div + div { margin-top: 0; }
+    th, td { padding: .50rem .53rem; }
+  }
+  @media print {
+    body, .model { background: white; }
+    main { max-width: none; padding: 0; }
+    .control { position: static; }
+    .model { break-inside: avoid; }
+    .modebar { display: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>How the cutoff changes what we keep</h1>
+    <p>Five models on the same 30 historical test TIFFs. The test set had <strong>1,607 false detections</strong>, <strong>249 confirmed real structures</strong>, and <strong>14 ambiguous candidates</strong>.</p>
+  </header>
+  <div class="highlights">
+    <p><strong>At the original 100% validation cutoff, Blend 1962 flagged 539 false detections and kept every real and ambiguous candidate on test.</strong></p>
+    <p>@@FINDINGS@@</p>
+  </div>
+  <div class="table-scroll">
+    <table aria-label="Historical test results at the 100 percent validation cutoff">
+      <thead><tr><th scope="col">Model at the 100% cutoff</th><th scope="col">False detections flagged</th><th scope="col">Real kept</th><th scope="col">Ambiguous kept</th></tr></thead>
+      <tbody>@@OVERVIEW@@</tbody>
+    </table>
+  </div>
+  <div class="control">
+    <label for="threshold">Protected retention target on validation</label>
+    <select id="threshold" aria-describedby="instructions" disabled>@@OPTIONS@@</select>
+    <span class="muted" id="instructions">Change the target to move the selected point on all five plots.</span>
+    <span id="threshold-state" class="sr-only" aria-live="polite"></span>
+  </div>
+  <p class="muted">The diamond marks the original 100% cutoff. The dot shows the selected cutoff. The line traces what happens across score thresholds on the historical test images. Moving right means fewer real structures are kept.</p>
+@@SECTIONS@@
+  <section class="evidence" aria-labelledby="calibration">
+    <h2 id="calibration">How we moved the threshold</h2>
+    <p>For each target, we picked a cutoff using the validation scores and flagged candidates with scores strictly above it. Ties stayed. The target covers real and ambiguous candidates together. Each chart shows confirmed real structures on its horizontal axis and reports ambiguous candidates separately.</p>
+    <p>Grouped validation checked each TIFF group using a cutoff set on the other groups. It shows what happened when the groups used to set the cutoff changed. The historical test line uses scores from TIFFs that had been assessed before. A cutoff that kept every real structure here still needs to be checked on fresh images.</p>
+    <p><a href="threshold_results.csv">Exact counts and score cutoffs for all five models</a></p>
+  </section>
+</main>
+<script>@@PLOTLY@@</script>
+<script id="sweep-data" type="application/json">@@DATA@@</script>
+<script>
+  const sweep = JSON.parse(document.getElementById("sweep-data").textContent);
+  const control = document.getElementById("threshold");
+  const state = document.getElementById("threshold-state");
+  const number = new Intl.NumberFormat("en-US");
+  const percent = new Intl.NumberFormat("en-US", {style: "percent", minimumFractionDigits: 1, maximumFractionDigits: 1});
+
+  function pointValues(p) {
+    return [p.test_confirmed_real_kept, 100 * p.test_not_real_flagged / p.test_not_real_total,
+            [p.test_not_real_flagged, p.test_ambiguous_kept, p.validation_target_pct, p.score_cutoff]];
+  }
+
+  function marker(p, markerStyle) {
+    const [x, y, extra] = pointValues(p);
+    return { type: "scatter", mode: "markers", x: [x], y: [y], customdata: [extra], marker: markerStyle,
+             hovertemplate: "%{customdata[2]}% validation target<br>%{customdata[0]:,d} Not-real flagged (%{y:.1f}%)<br>%{x:d}/249 real kept<br>%{customdata[1]:d}/14 ambiguous kept<extra></extra>" };
+  }
+
+  function draw(model, index) {
+    const curve = model.curve;
+    const total = model.points[0].test_not_real_total;
+    const span = (model.points[0].test_confirmed_real_total - sweep.min_real);
+    const realTicks = [249, 245, 240, 235, 230, 225, 220, 215].filter(x => x >= sweep.min_real);
+    return Plotly.newPlot(document.getElementById(`chart-${index}`), [
+      {
+        type: "scatter", mode: "lines", x: curve.real_kept, y: curve.not_real_flagged.map(n => 100 * n / total),
+        customdata: curve.not_real_flagged.map((n, k) => [n, curve.ambiguous_kept[k], curve.cutoff[k]]),
+        line: {color: "#517193", width: 2.4, simplify: false},
+        hovertemplate: "%{customdata[0]:,d} Not-real flagged (%{y:.1f}%)<br>%{x:d}/249 real kept<br>%{customdata[1]:d}/14 ambiguous kept<br>Score cutoff %{customdata[2]:.5f}<extra>Historical test</extra>"
+      },
+      {
+        type: "scatter", mode: "markers", x: model.points.map(p => pointValues(p)[0]), y: model.points.map(p => pointValues(p)[1]),
+        customdata: model.points.map(p => pointValues(p)[2]),
+        marker: {size: 6, color: "#517193"},
+        hovertemplate: "%{customdata[2]}% validation target<br>%{customdata[0]:,d} Not-real flagged (%{y:.1f}%)<br>%{x:d}/249 real kept<br>%{customdata[1]:d}/14 ambiguous kept<extra></extra>"
+      },
+      marker(model.points[0], {symbol: "diamond-open", size: 17, color: "#04776f", line: {width: 2}}),
+      marker(model.points[0], {symbol: "circle", size: 11, color: "#ac4f24", line: {color: "#fff", width: 1.2}})
+    ], {
+      showlegend: false, height: document.getElementById(`chart-${index}`).clientHeight,
+      margin: {t: 13, r: 14, b: 61, l: 64}, hovermode: "closest", paper_bgcolor: "#fff", plot_bgcolor: "#fff",
+      font: {family: "Segoe UI, Arial, sans-serif", color: "#17233a", size: 12},
+      xaxis: {range: [249 + Math.max(.45, span * .022), sweep.min_real], tickmode: "array", tickvals: realTicks,
+              title: {text: "Real structures kept (out of 249)", standoff: 13}, gridcolor: "#e4ebf1", zeroline: false},
+      yaxis: {range: [-2, 102], ticksuffix: "%", dtick: 25, title: {text: "False detections flagged", standoff: 9},
+              gridcolor: "#e4ebf1", zeroline: false}
+    }, {responsive: true, displaylogo: false, scrollZoom: false, modeBarButtonsToRemove: ["select2d", "lasso2d", "toggleSpikelines"]});
+  }
+
+  function update() {
+    const choice = Number(control.value);
+    state.textContent = `${sweep.models[0].points[choice].validation_target_pct}% validation target selected`;
+    const updates = sweep.models.map((model, index) => {
+      const p = model.points[choice];
+      const [x, y, extra] = pointValues(p);
+      const readout = document.getElementById(`readout-${index}`);
+      const set = (key, value) => { readout.querySelector(`[data-value="${key}"]`).textContent = value; };
+      set("not-real", `${number.format(p.test_not_real_flagged)} of ${number.format(p.test_not_real_total)} (${percent.format(p.test_not_real_flagged / p.test_not_real_total)})`);
+      set("confirmed", `${p.test_confirmed_real_kept} of ${p.test_confirmed_real_total}`);
+      set("ambiguous", `${p.test_ambiguous_kept} of ${p.test_ambiguous_total}`);
+      set("grouped", `${p.grouped_validation_protected_kept} of ${p.grouped_validation_protected_total}`);
+      return Plotly.restyle(document.getElementById(`chart-${index}`), {x: [[x]], y: [[y]], customdata: [[extra]]}, [3]);
+    });
+    return Promise.all(updates);
+  }
+
+  Promise.all(sweep.models.map(draw)).then(() => {
+    control.disabled = false;
+    control.addEventListener("change", update);
+  });
+</script>
+</body>
+</html>

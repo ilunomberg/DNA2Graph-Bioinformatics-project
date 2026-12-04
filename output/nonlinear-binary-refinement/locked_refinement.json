@@ -1,0 +1,291 @@
+{
+  "boost_finalists": [
+    "boost_16",
+    "boost_15",
+    "boost_59",
+    "boost_55",
+    "boost_26",
+    "boost_04",
+    "boost_46",
+    "boost_52"
+  ],
+  "head_finalists": {
+    "mask": [
+      "mask_head_06",
+      "mask_head_11",
+      "mask_head_01",
+      "mask_head_02"
+    ],
+    "multiscale": [
+      "multiscale_head_05",
+      "multiscale_head_00",
+      "multiscale_head_11",
+      "multiscale_head_10"
+    ]
+  },
+  "cnn_variants": [
+    "mask_original_rot",
+    "multiscale_original_rot",
+    "mask_ft_inverse",
+    "mask_ft_inverse_rot",
+    "mask_ft_subtype",
+    "mask_ft_subtype_rot",
+    "mask_ft_focal",
+    "mask_ft_focal_rot",
+    "multiscale_ft_subtype",
+    "multiscale_ft_subtype_rot",
+    "multiscale_ft_focal",
+    "multiscale_ft_focal_rot"
+  ],
+  "manifest_sha256": "bd3e318f31a6573960d149e4e741497fb105770c1e2bb0936a6d9bc1568c5b1a",
+  "validation_scores_sha256": "13869ba7ee9e6fd3c475d675ceef8a872b6fc4e6dba603fb26dc78da8ebfec92",
+  "validation_fold_seed": 27431,
+  "cutoff_policy": "100% protected retention on calibration; strict >; no margin",
+  "selection": "Fewest confirmed-real flags, then fewest ambiguous flags, then most Not-real flags in grouped validation",
+  "validation_selected": "ensemble_0883",
+  "baseline": "original_three_input",
+  "cutoffs": {
+    "boost": 0.9886825667387086,
+    "multiscale": 0.9976125907901375,
+    "mask": 0.9989916564583438,
+    "original_resnet": 0.9974190958364102,
+    "previous_eight_class_blend": 0.9509109554999999,
+    "retain_all": 0.0,
+    "boost_16": 0.9793834537337501,
+    "boost_15": 0.9953739820635288,
+    "boost_59": 0.9473099075086346,
+    "boost_55": 0.9916139401364151,
+    "boost_26": 0.9629752733965954,
+    "boost_04": 0.9727478943577366,
+    "boost_46": 0.9958478731253287,
+    "boost_52": 0.922335660799875,
+    "mask_original_rot": 0.998018475373641,
+    "multiscale_original_rot": 0.9970247725609926,
+    "mask_ft_inverse": 0.9988839857401568,
+    "mask_ft_inverse_rot": 0.9977768988726387,
+    "mask_ft_subtype": 0.9991573576912437,
+    "mask_ft_subtype_rot": 0.9990651140505864,
+    "mask_ft_focal": 0.993384607321672,
+    "mask_ft_focal_rot": 0.9919917796384934,
+    "multiscale_ft_subtype": 0.9976677660824127,
+    "multiscale_ft_subtype_rot": 0.9982060595455403,
+    "multiscale_ft_focal": 0.9806548960854106,
+    "multiscale_ft_focal_rot": 0.9881584623844987,
+    "mask_head_06": 0.9994440302444194,
+    "mask_head_11": 0.9989493092465824,
+    "mask_head_01": 0.9997028056913322,
+    "mask_head_02": 0.999946893593767,
+    "multiscale_head_05": 0.9952271149345748,
+    "multiscale_head_00": 0.9975238923310146,
+    "multiscale_head_11": 0.998593444693799,
+    "multiscale_head_10": 0.9915307621477115,
+    "original_three_input": 0.6754433100483611,
+    "original_features_resnet": 0.6155292853304675,
+    "ensemble_0883": 0.5685787211176787,
+    "ensemble_1039": 0.5689817302525524,
+    "ensemble_1014": 0.631380977968834,
+    "ensemble_0784": 0.5860592423428265,
+    "ensemble_0807": 0.6487999283539315,
+    "ensemble_1023": 0.6449489521762494,
+    "ensemble_0102": 0.6545316138276912,
+    "ensemble_1068": 0.6804406233207954,
+    "ensemble_1962": 0.6746372917786136,
+    "ensemble_0656": 0.5591684578183772,
+    "ensemble_1038": 0.6114991939817301,
+    "ensemble_0882": 0.6114991939817301
+  },
+  "pools": {
+    "boost": [
+      "boost",
+      "boost_15",
+      "boost_04",
+      "boost_55"
+    ],
+    "multiscale": [
+      "multiscale",
+      "multiscale_head_05",
+      "multiscale_head_00",
+      "multiscale_head_11"
+    ],
+    "mask": [
+      "mask",
+      "mask_ft_focal",
+      "mask_ft_inverse",
+      "mask_ft_focal_rot"
+    ]
+  },
+  "recipe_count": 2495,
+  "recipes": {
+    "original_three_input": {
+      "members": [
+        "boost",
+        "multiscale",
+        "mask"
+      ],
+      "rule": "mean"
+    },
+    "original_features_resnet": {
+      "members": [
+        "boost",
+        "original_resnet"
+      ],
+      "rule": "mean"
+    },
+    "ensemble_0883": {
+      "members": [
+        "boost_15",
+        "multiscale_head_05",
+        "mask_ft_inverse"
+      ],
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "agreement": 0.25
+    },
+    "ensemble_1039": {
+      "members": [
+        "boost_15",
+        "multiscale_head_00",
+        "mask_ft_inverse"
+      ],
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "agreement": 0.25
+    },
+    "ensemble_1014": {
+      "members": [
+        "boost_15",
+        "multiscale_head_00",
+        "mask_ft_inverse"
+      ],
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "agreement": 0.0
+    },
+    "ensemble_0784": {
+      "members": [
+        "boost_15",
+        "multiscale_head_05",
+        "mask"
+      ],
+      "weights": [
+        2,
+        1,
+        1
+      ],
+      "agreement": 0.25
+    },
+    "ensemble_0807": {
+      "members": [
+        "boost_15",
+        "multiscale_head_05",
+        "mask"
+      ],
+      "weights": [
+        2,
+        3,
+        1
+      ],
+      "agreement": 0.0
+    },
+    "ensemble_1023": {
+      "members": [
+        "boost_15",
+        "multiscale_head_00",
+        "mask_ft_inverse"
+      ],
+      "weights": [
+        1,
+        1,
+        2
+      ],
+      "agreement": 0.0
+    },
+    "ensemble_0102": {
+      "members": [
+        "boost",
+        "multiscale",
+        "mask_ft_inverse"
+      ],
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "agreement": 0.0
+    },
+    "ensemble_1068": {
+      "members": [
+        "boost_15",
+        "multiscale_head_00",
+        "mask_ft_focal_rot"
+      ],
+      "weights": [
+        1,
+        3,
+        1
+      ],
+      "agreement": 0.0
+    },
+    "ensemble_1962": {
+      "members": [
+        "boost_55",
+        "multiscale",
+        "mask_ft_inverse"
+      ],
+      "weights": [
+        3,
+        1,
+        1
+      ],
+      "agreement": 0.0
+    },
+    "ensemble_0656": {
+      "members": [
+        "boost_15",
+        "multiscale",
+        "mask"
+      ],
+      "weights": [
+        1,
+        3,
+        2
+      ],
+      "agreement": 0.55
+    },
+    "ensemble_1038": {
+      "members": [
+        "boost_15",
+        "multiscale_head_00",
+        "mask_ft_inverse"
+      ],
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "agreement": 0.0
+    },
+    "ensemble_0882": {
+      "members": [
+        "boost_15",
+        "multiscale_head_05",
+        "mask_ft_inverse"
+      ],
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "agreement": 0.0
+    }
+  }
+}

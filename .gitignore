@@ -1,5 +1,15 @@
 # Raw datasets (large image files) - keep out of version control
 /data/
 
+# Candidate-level results and TIFF assignments stay local.
+/output/nonlinear-binary-study/historical_test_review_queue.csv
+/output/nonlinear-binary-study/historical_test_scores.csv
+/output/nonlinear-binary-study/protected_flags.csv
+/output/nonlinear-binary-study/validation_tiff_folds.csv
+/output/nonlinear-binary-refinement/boost_training_tiffs.csv
+/output/nonlinear-binary-refinement/grouped_validation_tiffs.csv
+/output/nonlinear-binary-refinement/historical_review_queue.csv
+/output/nonlinear-binary-refinement/protected_test_flags.csv
+
 # macOS metadata
 .DS_Store
