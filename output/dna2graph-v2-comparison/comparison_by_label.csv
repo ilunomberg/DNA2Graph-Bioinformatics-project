@@ -1,0 +1,838 @@
+context,model,label,policy,expert_label,candidates,flagged
+historical,ours_graph,Our graph features,100,Bubble,11,0
+historical,ours_graph,Our graph features,100,Not-real,1607,204
+historical,ours_graph,Our graph features,100,X,54,0
+historical,ours_graph,Our graph features,100,Y,42,1
+historical,ours_graph,Our graph features,100,i-loop,113,2
+historical,ours_graph,Our graph features,100,other-complex,29,0
+historical,ours_graph,Our graph features,100,uncertain,13,0
+historical,ours_graph,Our graph features,100,wild-card,1,0
+historical,ours_graph,Our graph features,99,Bubble,11,0
+historical,ours_graph,Our graph features,99,Not-real,1607,308
+historical,ours_graph,Our graph features,99,X,54,0
+historical,ours_graph,Our graph features,99,Y,42,1
+historical,ours_graph,Our graph features,99,i-loop,113,2
+historical,ours_graph,Our graph features,99,other-complex,29,0
+historical,ours_graph,Our graph features,99,uncertain,13,0
+historical,ours_graph,Our graph features,99,wild-card,1,0
+historical,v2_refit,"v2 features, matched learner",100,Bubble,11,0
+historical,v2_refit,"v2 features, matched learner",100,Not-real,1607,153
+historical,v2_refit,"v2 features, matched learner",100,X,54,0
+historical,v2_refit,"v2 features, matched learner",100,Y,42,0
+historical,v2_refit,"v2 features, matched learner",100,i-loop,113,0
+historical,v2_refit,"v2 features, matched learner",100,other-complex,29,0
+historical,v2_refit,"v2 features, matched learner",100,uncertain,13,0
+historical,v2_refit,"v2 features, matched learner",100,wild-card,1,0
+historical,v2_refit,"v2 features, matched learner",99,Bubble,11,0
+historical,v2_refit,"v2 features, matched learner",99,Not-real,1607,183
+historical,v2_refit,"v2 features, matched learner",99,X,54,0
+historical,v2_refit,"v2 features, matched learner",99,Y,42,0
+historical,v2_refit,"v2 features, matched learner",99,i-loop,113,0
+historical,v2_refit,"v2 features, matched learner",99,other-complex,29,0
+historical,v2_refit,"v2 features, matched learner",99,uncertain,13,0
+historical,v2_refit,"v2 features, matched learner",99,wild-card,1,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",100,Bubble,11,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",100,Not-real,1607,130
+historical,v2_settings_refit,"v2 features, v2 tree settings",100,X,54,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",100,Y,42,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",100,i-loop,113,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",100,other-complex,29,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",100,uncertain,13,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",100,wild-card,1,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",99,Bubble,11,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",99,Not-real,1607,420
+historical,v2_settings_refit,"v2 features, v2 tree settings",99,X,54,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",99,Y,42,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",99,i-loop,113,1
+historical,v2_settings_refit,"v2 features, v2 tree settings",99,other-complex,29,0
+historical,v2_settings_refit,"v2 features, v2 tree settings",99,uncertain,13,1
+historical,v2_settings_refit,"v2 features, v2 tree settings",99,wild-card,1,0
+historical,combined_graph,Both graph feature sets,100,Bubble,11,0
+historical,combined_graph,Both graph feature sets,100,Not-real,1607,236
+historical,combined_graph,Both graph feature sets,100,X,54,0
+historical,combined_graph,Both graph feature sets,100,Y,42,0
+historical,combined_graph,Both graph feature sets,100,i-loop,113,0
+historical,combined_graph,Both graph feature sets,100,other-complex,29,0
+historical,combined_graph,Both graph feature sets,100,uncertain,13,0
+historical,combined_graph,Both graph feature sets,100,wild-card,1,0
+historical,combined_graph,Both graph feature sets,99,Bubble,11,0
+historical,combined_graph,Both graph feature sets,99,Not-real,1607,456
+historical,combined_graph,Both graph feature sets,99,X,54,0
+historical,combined_graph,Both graph feature sets,99,Y,42,0
+historical,combined_graph,Both graph feature sets,99,i-loop,113,1
+historical,combined_graph,Both graph feature sets,99,other-complex,29,0
+historical,combined_graph,Both graph feature sets,99,uncertain,13,0
+historical,combined_graph,Both graph feature sets,99,wild-card,1,0
+historical,ours_graph_gray,Our graph + grayscale features,100,Bubble,11,0
+historical,ours_graph_gray,Our graph + grayscale features,100,Not-real,1607,388
+historical,ours_graph_gray,Our graph + grayscale features,100,X,54,0
+historical,ours_graph_gray,Our graph + grayscale features,100,Y,42,0
+historical,ours_graph_gray,Our graph + grayscale features,100,i-loop,113,2
+historical,ours_graph_gray,Our graph + grayscale features,100,other-complex,29,0
+historical,ours_graph_gray,Our graph + grayscale features,100,uncertain,13,1
+historical,ours_graph_gray,Our graph + grayscale features,100,wild-card,1,0
+historical,ours_graph_gray,Our graph + grayscale features,99,Bubble,11,0
+historical,ours_graph_gray,Our graph + grayscale features,99,Not-real,1607,489
+historical,ours_graph_gray,Our graph + grayscale features,99,X,54,0
+historical,ours_graph_gray,Our graph + grayscale features,99,Y,42,0
+historical,ours_graph_gray,Our graph + grayscale features,99,i-loop,113,2
+historical,ours_graph_gray,Our graph + grayscale features,99,other-complex,29,0
+historical,ours_graph_gray,Our graph + grayscale features,99,uncertain,13,1
+historical,ours_graph_gray,Our graph + grayscale features,99,wild-card,1,0
+historical,v2_graph_gray,v2 graph + our grayscale features,100,Bubble,11,0
+historical,v2_graph_gray,v2 graph + our grayscale features,100,Not-real,1607,116
+historical,v2_graph_gray,v2 graph + our grayscale features,100,X,54,0
+historical,v2_graph_gray,v2 graph + our grayscale features,100,Y,42,0
+historical,v2_graph_gray,v2 graph + our grayscale features,100,i-loop,113,0
+historical,v2_graph_gray,v2 graph + our grayscale features,100,other-complex,29,0
+historical,v2_graph_gray,v2 graph + our grayscale features,100,uncertain,13,0
+historical,v2_graph_gray,v2 graph + our grayscale features,100,wild-card,1,0
+historical,v2_graph_gray,v2 graph + our grayscale features,99,Bubble,11,0
+historical,v2_graph_gray,v2 graph + our grayscale features,99,Not-real,1607,271
+historical,v2_graph_gray,v2 graph + our grayscale features,99,X,54,0
+historical,v2_graph_gray,v2 graph + our grayscale features,99,Y,42,1
+historical,v2_graph_gray,v2 graph + our grayscale features,99,i-loop,113,0
+historical,v2_graph_gray,v2 graph + our grayscale features,99,other-complex,29,0
+historical,v2_graph_gray,v2 graph + our grayscale features,99,uncertain,13,0
+historical,v2_graph_gray,v2 graph + our grayscale features,99,wild-card,1,0
+historical,v2_shipped,Federico v2 shipped,shipped,Bubble,11,0
+historical,v2_shipped,Federico v2 shipped,shipped,Not-real,1607,588
+historical,v2_shipped,Federico v2 shipped,shipped,X,54,0
+historical,v2_shipped,Federico v2 shipped,shipped,Y,42,3
+historical,v2_shipped,Federico v2 shipped,shipped,i-loop,113,3
+historical,v2_shipped,Federico v2 shipped,shipped,other-complex,29,0
+historical,v2_shipped,Federico v2 shipped,shipped,uncertain,13,2
+historical,v2_shipped,Federico v2 shipped,shipped,wild-card,1,0
+historical,v2_shipped,Federico v2 shipped,100,Bubble,11,0
+historical,v2_shipped,Federico v2 shipped,100,Not-real,1607,41
+historical,v2_shipped,Federico v2 shipped,100,X,54,0
+historical,v2_shipped,Federico v2 shipped,100,Y,42,0
+historical,v2_shipped,Federico v2 shipped,100,i-loop,113,0
+historical,v2_shipped,Federico v2 shipped,100,other-complex,29,0
+historical,v2_shipped,Federico v2 shipped,100,uncertain,13,0
+historical,v2_shipped,Federico v2 shipped,100,wild-card,1,0
+historical,v2_shipped,Federico v2 shipped,99,Bubble,11,0
+historical,v2_shipped,Federico v2 shipped,99,Not-real,1607,183
+historical,v2_shipped,Federico v2 shipped,99,X,54,0
+historical,v2_shipped,Federico v2 shipped,99,Y,42,1
+historical,v2_shipped,Federico v2 shipped,99,i-loop,113,1
+historical,v2_shipped,Federico v2 shipped,99,other-complex,29,0
+historical,v2_shipped,Federico v2 shipped,99,uncertain,13,0
+historical,v2_shipped,Federico v2 shipped,99,wild-card,1,0
+historical,retain_all,Retain all,100,Bubble,11,0
+historical,retain_all,Retain all,100,Not-real,1607,0
+historical,retain_all,Retain all,100,X,54,0
+historical,retain_all,Retain all,100,Y,42,0
+historical,retain_all,Retain all,100,i-loop,113,0
+historical,retain_all,Retain all,100,other-complex,29,0
+historical,retain_all,Retain all,100,uncertain,13,0
+historical,retain_all,Retain all,100,wild-card,1,0
+historical,retain_all,Retain all,99,Bubble,11,0
+historical,retain_all,Retain all,99,Not-real,1607,0
+historical,retain_all,Retain all,99,X,54,0
+historical,retain_all,Retain all,99,Y,42,0
+historical,retain_all,Retain all,99,i-loop,113,0
+historical,retain_all,Retain all,99,other-complex,29,0
+historical,retain_all,Retain all,99,uncertain,13,0
+historical,retain_all,Retain all,99,wild-card,1,0
+historical,existing_boost,Boosting branch of Blend 1962,100,Bubble,11,0
+historical,existing_boost,Boosting branch of Blend 1962,100,Not-real,1607,303
+historical,existing_boost,Boosting branch of Blend 1962,100,X,54,0
+historical,existing_boost,Boosting branch of Blend 1962,100,Y,42,0
+historical,existing_boost,Boosting branch of Blend 1962,100,i-loop,113,1
+historical,existing_boost,Boosting branch of Blend 1962,100,other-complex,29,0
+historical,existing_boost,Boosting branch of Blend 1962,100,uncertain,13,0
+historical,existing_boost,Boosting branch of Blend 1962,100,wild-card,1,0
+historical,existing_boost,Boosting branch of Blend 1962,99,Bubble,11,0
+historical,existing_boost,Boosting branch of Blend 1962,99,Not-real,1607,596
+historical,existing_boost,Boosting branch of Blend 1962,99,X,54,0
+historical,existing_boost,Boosting branch of Blend 1962,99,Y,42,1
+historical,existing_boost,Boosting branch of Blend 1962,99,i-loop,113,1
+historical,existing_boost,Boosting branch of Blend 1962,99,other-complex,29,0
+historical,existing_boost,Boosting branch of Blend 1962,99,uncertain,13,1
+historical,existing_boost,Boosting branch of Blend 1962,99,wild-card,1,0
+historical,blend_1962,Blend 1962,100,Bubble,11,0
+historical,blend_1962,Blend 1962,100,Not-real,1607,539
+historical,blend_1962,Blend 1962,100,X,54,0
+historical,blend_1962,Blend 1962,100,Y,42,0
+historical,blend_1962,Blend 1962,100,i-loop,113,0
+historical,blend_1962,Blend 1962,100,other-complex,29,0
+historical,blend_1962,Blend 1962,100,uncertain,13,0
+historical,blend_1962,Blend 1962,100,wild-card,1,0
+historical,blend_1962,Blend 1962,99,Bubble,11,0
+historical,blend_1962,Blend 1962,99,Not-real,1607,599
+historical,blend_1962,Blend 1962,99,X,54,0
+historical,blend_1962,Blend 1962,99,Y,42,1
+historical,blend_1962,Blend 1962,99,i-loop,113,1
+historical,blend_1962,Blend 1962,99,other-complex,29,0
+historical,blend_1962,Blend 1962,99,uncertain,13,0
+historical,blend_1962,Blend 1962,99,wild-card,1,0
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,100,Bubble,11,0
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,100,Not-real,1607,110
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,100,X,54,0
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,100,Y,42,0
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,100,i-loop,113,0
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,100,other-complex,29,0
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,100,uncertain,13,0
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,100,wild-card,1,0
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,99,Bubble,11,0
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,99,Not-real,1607,482
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,99,X,54,0
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,99,Y,42,2
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,99,i-loop,113,2
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,99,other-complex,29,0
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,99,uncertain,13,1
+historical,shipped_plus_cnns,v2 shipped + two EfficientNets,99,wild-card,1,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,100,Bubble,11,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,100,Not-real,1607,435
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,100,X,54,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,100,Y,42,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,100,i-loop,113,1
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,100,other-complex,29,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,100,uncertain,13,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,100,wild-card,1,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,99,Bubble,11,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,99,Not-real,1607,536
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,99,X,54,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,99,Y,42,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,99,i-loop,113,1
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,99,other-complex,29,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,99,uncertain,13,0
+historical,refit_plus_cnns,v2 features refit + two EfficientNets,99,wild-card,1,0
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,100,Bubble,11,0
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,100,Not-real,1607,493
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,100,X,54,0
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,100,Y,42,0
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,100,i-loop,113,1
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,100,other-complex,29,0
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,100,uncertain,13,0
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,100,wild-card,1,0
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,99,Bubble,11,0
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,99,Not-real,1607,669
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,99,X,54,0
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,99,Y,42,1
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,99,i-loop,113,1
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,99,other-complex,29,0
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,99,uncertain,13,0
+historical,both_plus_cnns,Both graph feature sets + two EfficientNets,99,wild-card,1,0
+Rac19_A1,ours_graph,Our graph features,100,Bubble,16,0
+Rac19_A1,ours_graph,Our graph features,100,Not-real,6312,994
+Rac19_A1,ours_graph,Our graph features,100,X,202,0
+Rac19_A1,ours_graph,Our graph features,100,Y,151,1
+Rac19_A1,ours_graph,Our graph features,100,i-loop,534,4
+Rac19_A1,ours_graph,Our graph features,100,other-complex,162,1
+Rac19_A1,ours_graph,Our graph features,100,uncertain,41,2
+Rac19_A1,ours_graph,Our graph features,100,wild-card,4,0
+Rac19_A1,ours_graph,Our graph features,99,Bubble,16,0
+Rac19_A1,ours_graph,Our graph features,99,Not-real,6312,1274
+Rac19_A1,ours_graph,Our graph features,99,X,202,0
+Rac19_A1,ours_graph,Our graph features,99,Y,151,1
+Rac19_A1,ours_graph,Our graph features,99,i-loop,534,4
+Rac19_A1,ours_graph,Our graph features,99,other-complex,162,2
+Rac19_A1,ours_graph,Our graph features,99,uncertain,41,3
+Rac19_A1,ours_graph,Our graph features,99,wild-card,4,0
+Rac19_A1,v2_refit,"v2 features, matched learner",100,Bubble,16,0
+Rac19_A1,v2_refit,"v2 features, matched learner",100,Not-real,6312,138
+Rac19_A1,v2_refit,"v2 features, matched learner",100,X,202,0
+Rac19_A1,v2_refit,"v2 features, matched learner",100,Y,151,0
+Rac19_A1,v2_refit,"v2 features, matched learner",100,i-loop,534,0
+Rac19_A1,v2_refit,"v2 features, matched learner",100,other-complex,162,0
+Rac19_A1,v2_refit,"v2 features, matched learner",100,uncertain,41,0
+Rac19_A1,v2_refit,"v2 features, matched learner",100,wild-card,4,0
+Rac19_A1,v2_refit,"v2 features, matched learner",99,Bubble,16,0
+Rac19_A1,v2_refit,"v2 features, matched learner",99,Not-real,6312,188
+Rac19_A1,v2_refit,"v2 features, matched learner",99,X,202,0
+Rac19_A1,v2_refit,"v2 features, matched learner",99,Y,151,0
+Rac19_A1,v2_refit,"v2 features, matched learner",99,i-loop,534,0
+Rac19_A1,v2_refit,"v2 features, matched learner",99,other-complex,162,0
+Rac19_A1,v2_refit,"v2 features, matched learner",99,uncertain,41,0
+Rac19_A1,v2_refit,"v2 features, matched learner",99,wild-card,4,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",100,Bubble,16,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",100,Not-real,6312,75
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",100,X,202,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",100,Y,151,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",100,i-loop,534,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",100,other-complex,162,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",100,uncertain,41,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",100,wild-card,4,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",99,Bubble,16,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",99,Not-real,6312,327
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",99,X,202,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",99,Y,151,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",99,i-loop,534,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",99,other-complex,162,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",99,uncertain,41,0
+Rac19_A1,v2_settings_refit,"v2 features, v2 tree settings",99,wild-card,4,0
+Rac19_A1,combined_graph,Both graph feature sets,100,Bubble,16,0
+Rac19_A1,combined_graph,Both graph feature sets,100,Not-real,6312,573
+Rac19_A1,combined_graph,Both graph feature sets,100,X,202,0
+Rac19_A1,combined_graph,Both graph feature sets,100,Y,151,0
+Rac19_A1,combined_graph,Both graph feature sets,100,i-loop,534,1
+Rac19_A1,combined_graph,Both graph feature sets,100,other-complex,162,0
+Rac19_A1,combined_graph,Both graph feature sets,100,uncertain,41,1
+Rac19_A1,combined_graph,Both graph feature sets,100,wild-card,4,0
+Rac19_A1,combined_graph,Both graph feature sets,99,Bubble,16,0
+Rac19_A1,combined_graph,Both graph feature sets,99,Not-real,6312,810
+Rac19_A1,combined_graph,Both graph feature sets,99,X,202,0
+Rac19_A1,combined_graph,Both graph feature sets,99,Y,151,0
+Rac19_A1,combined_graph,Both graph feature sets,99,i-loop,534,1
+Rac19_A1,combined_graph,Both graph feature sets,99,other-complex,162,0
+Rac19_A1,combined_graph,Both graph feature sets,99,uncertain,41,2
+Rac19_A1,combined_graph,Both graph feature sets,99,wild-card,4,0
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,100,Bubble,16,1
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,100,Not-real,6312,1397
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,100,X,202,0
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,100,Y,151,0
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,100,i-loop,534,3
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,100,other-complex,162,1
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,100,uncertain,41,1
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,100,wild-card,4,0
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,99,Bubble,16,1
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,99,Not-real,6312,1981
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,99,X,202,0
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,99,Y,151,2
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,99,i-loop,534,6
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,99,other-complex,162,1
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,99,uncertain,41,2
+Rac19_A1,ours_graph_gray,Our graph + grayscale features,99,wild-card,4,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,100,Bubble,16,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,100,Not-real,6312,454
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,100,X,202,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,100,Y,151,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,100,i-loop,534,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,100,other-complex,162,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,100,uncertain,41,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,100,wild-card,4,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,99,Bubble,16,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,99,Not-real,6312,478
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,99,X,202,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,99,Y,151,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,99,i-loop,534,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,99,other-complex,162,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,99,uncertain,41,0
+Rac19_A1,v2_graph_gray,v2 graph + our grayscale features,99,wild-card,4,0
+Rac19_A1,v2_shipped,Federico v2 shipped,shipped,Bubble,16,1
+Rac19_A1,v2_shipped,Federico v2 shipped,shipped,Not-real,6312,1678
+Rac19_A1,v2_shipped,Federico v2 shipped,shipped,X,202,1
+Rac19_A1,v2_shipped,Federico v2 shipped,shipped,Y,151,4
+Rac19_A1,v2_shipped,Federico v2 shipped,shipped,i-loop,534,8
+Rac19_A1,v2_shipped,Federico v2 shipped,shipped,other-complex,162,1
+Rac19_A1,v2_shipped,Federico v2 shipped,shipped,uncertain,41,3
+Rac19_A1,v2_shipped,Federico v2 shipped,shipped,wild-card,4,0
+Rac19_A1,v2_shipped,Federico v2 shipped,100,Bubble,16,0
+Rac19_A1,v2_shipped,Federico v2 shipped,100,Not-real,6312,70
+Rac19_A1,v2_shipped,Federico v2 shipped,100,X,202,0
+Rac19_A1,v2_shipped,Federico v2 shipped,100,Y,151,0
+Rac19_A1,v2_shipped,Federico v2 shipped,100,i-loop,534,0
+Rac19_A1,v2_shipped,Federico v2 shipped,100,other-complex,162,0
+Rac19_A1,v2_shipped,Federico v2 shipped,100,uncertain,41,0
+Rac19_A1,v2_shipped,Federico v2 shipped,100,wild-card,4,0
+Rac19_A1,v2_shipped,Federico v2 shipped,99,Bubble,16,0
+Rac19_A1,v2_shipped,Federico v2 shipped,99,Not-real,6312,106
+Rac19_A1,v2_shipped,Federico v2 shipped,99,X,202,0
+Rac19_A1,v2_shipped,Federico v2 shipped,99,Y,151,0
+Rac19_A1,v2_shipped,Federico v2 shipped,99,i-loop,534,0
+Rac19_A1,v2_shipped,Federico v2 shipped,99,other-complex,162,0
+Rac19_A1,v2_shipped,Federico v2 shipped,99,uncertain,41,0
+Rac19_A1,v2_shipped,Federico v2 shipped,99,wild-card,4,0
+Rac19_A1,retain_all,Retain all,100,Bubble,16,0
+Rac19_A1,retain_all,Retain all,100,Not-real,6312,0
+Rac19_A1,retain_all,Retain all,100,X,202,0
+Rac19_A1,retain_all,Retain all,100,Y,151,0
+Rac19_A1,retain_all,Retain all,100,i-loop,534,0
+Rac19_A1,retain_all,Retain all,100,other-complex,162,0
+Rac19_A1,retain_all,Retain all,100,uncertain,41,0
+Rac19_A1,retain_all,Retain all,100,wild-card,4,0
+Rac19_A1,retain_all,Retain all,99,Bubble,16,0
+Rac19_A1,retain_all,Retain all,99,Not-real,6312,0
+Rac19_A1,retain_all,Retain all,99,X,202,0
+Rac19_A1,retain_all,Retain all,99,Y,151,0
+Rac19_A1,retain_all,Retain all,99,i-loop,534,0
+Rac19_A1,retain_all,Retain all,99,other-complex,162,0
+Rac19_A1,retain_all,Retain all,99,uncertain,41,0
+Rac19_A1,retain_all,Retain all,99,wild-card,4,0
+Rac19_A1,resnet18,ResNet18 from other samples,100,Bubble,16,1
+Rac19_A1,resnet18,ResNet18 from other samples,100,Not-real,6312,1645
+Rac19_A1,resnet18,ResNet18 from other samples,100,X,202,1
+Rac19_A1,resnet18,ResNet18 from other samples,100,Y,151,8
+Rac19_A1,resnet18,ResNet18 from other samples,100,i-loop,534,14
+Rac19_A1,resnet18,ResNet18 from other samples,100,other-complex,162,0
+Rac19_A1,resnet18,ResNet18 from other samples,100,uncertain,41,8
+Rac19_A1,resnet18,ResNet18 from other samples,100,wild-card,4,0
+Rac19_A1,resnet18,ResNet18 from other samples,99,Bubble,16,1
+Rac19_A1,resnet18,ResNet18 from other samples,99,Not-real,6312,1766
+Rac19_A1,resnet18,ResNet18 from other samples,99,X,202,1
+Rac19_A1,resnet18,ResNet18 from other samples,99,Y,151,8
+Rac19_A1,resnet18,ResNet18 from other samples,99,i-loop,534,16
+Rac19_A1,resnet18,ResNet18 from other samples,99,other-complex,162,0
+Rac19_A1,resnet18,ResNet18 from other samples,99,uncertain,41,8
+Rac19_A1,resnet18,ResNet18 from other samples,99,wild-card,4,0
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,100,Bubble,16,0
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,100,Not-real,6312,864
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,100,X,202,0
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,100,Y,151,0
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,100,i-loop,534,2
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,100,other-complex,162,0
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,100,uncertain,41,2
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,100,wild-card,4,0
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,99,Bubble,16,0
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,99,Not-real,6312,2192
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,99,X,202,1
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,99,Y,151,3
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,99,i-loop,534,12
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,99,other-complex,162,2
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,99,uncertain,41,4
+Rac19_A1,ours_plus_resnet,Our graph + ResNet18,99,wild-card,4,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,100,Bubble,16,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,100,Not-real,6312,223
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,100,X,202,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,100,Y,151,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,100,i-loop,534,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,100,other-complex,162,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,100,uncertain,41,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,100,wild-card,4,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,99,Bubble,16,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,99,Not-real,6312,296
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,99,X,202,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,99,Y,151,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,99,i-loop,534,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,99,other-complex,162,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,99,uncertain,41,0
+Rac19_A1,v2_plus_resnet,v2 features refit + ResNet18,99,wild-card,4,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,100,Bubble,16,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,100,Not-real,6312,542
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,100,X,202,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,100,Y,151,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,100,i-loop,534,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,100,other-complex,162,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,100,uncertain,41,2
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,100,wild-card,4,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,99,Bubble,16,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,99,Not-real,6312,771
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,99,X,202,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,99,Y,151,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,99,i-loop,534,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,99,other-complex,162,0
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,99,uncertain,41,2
+Rac19_A1,both_plus_resnet,Both graph feature sets + ResNet18,99,wild-card,4,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,100,Bubble,16,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,100,Not-real,6312,134
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,100,X,202,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,100,Y,151,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,100,i-loop,534,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,100,other-complex,162,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,100,uncertain,41,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,100,wild-card,4,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,99,Bubble,16,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,99,Not-real,6312,687
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,99,X,202,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,99,Y,151,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,99,i-loop,534,1
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,99,other-complex,162,0
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,99,uncertain,41,1
+Rac19_A1,shipped_plus_resnet,v2 shipped + ResNet18,99,wild-card,4,0
+Rac19_A3,ours_graph,Our graph features,100,Bubble,9,0
+Rac19_A3,ours_graph,Our graph features,100,Not-real,1514,77
+Rac19_A3,ours_graph,Our graph features,100,X,50,0
+Rac19_A3,ours_graph,Our graph features,100,Y,76,0
+Rac19_A3,ours_graph,Our graph features,100,i-loop,57,1
+Rac19_A3,ours_graph,Our graph features,100,other-complex,18,0
+Rac19_A3,ours_graph,Our graph features,100,uncertain,14,0
+Rac19_A3,ours_graph,Our graph features,99,Bubble,9,1
+Rac19_A3,ours_graph,Our graph features,99,Not-real,1514,175
+Rac19_A3,ours_graph,Our graph features,99,X,50,0
+Rac19_A3,ours_graph,Our graph features,99,Y,76,1
+Rac19_A3,ours_graph,Our graph features,99,i-loop,57,1
+Rac19_A3,ours_graph,Our graph features,99,other-complex,18,0
+Rac19_A3,ours_graph,Our graph features,99,uncertain,14,0
+Rac19_A3,v2_refit,"v2 features, matched learner",100,Bubble,9,0
+Rac19_A3,v2_refit,"v2 features, matched learner",100,Not-real,1514,50
+Rac19_A3,v2_refit,"v2 features, matched learner",100,X,50,0
+Rac19_A3,v2_refit,"v2 features, matched learner",100,Y,76,0
+Rac19_A3,v2_refit,"v2 features, matched learner",100,i-loop,57,0
+Rac19_A3,v2_refit,"v2 features, matched learner",100,other-complex,18,0
+Rac19_A3,v2_refit,"v2 features, matched learner",100,uncertain,14,0
+Rac19_A3,v2_refit,"v2 features, matched learner",99,Bubble,9,0
+Rac19_A3,v2_refit,"v2 features, matched learner",99,Not-real,1514,97
+Rac19_A3,v2_refit,"v2 features, matched learner",99,X,50,0
+Rac19_A3,v2_refit,"v2 features, matched learner",99,Y,76,0
+Rac19_A3,v2_refit,"v2 features, matched learner",99,i-loop,57,0
+Rac19_A3,v2_refit,"v2 features, matched learner",99,other-complex,18,0
+Rac19_A3,v2_refit,"v2 features, matched learner",99,uncertain,14,1
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",100,Bubble,9,0
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",100,Not-real,1514,42
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",100,X,50,0
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",100,Y,76,0
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",100,i-loop,57,0
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",100,other-complex,18,0
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",100,uncertain,14,0
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",99,Bubble,9,0
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",99,Not-real,1514,184
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",99,X,50,0
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",99,Y,76,1
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",99,i-loop,57,1
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",99,other-complex,18,0
+Rac19_A3,v2_settings_refit,"v2 features, v2 tree settings",99,uncertain,14,1
+Rac19_A3,combined_graph,Both graph feature sets,100,Bubble,9,0
+Rac19_A3,combined_graph,Both graph feature sets,100,Not-real,1514,74
+Rac19_A3,combined_graph,Both graph feature sets,100,X,50,0
+Rac19_A3,combined_graph,Both graph feature sets,100,Y,76,0
+Rac19_A3,combined_graph,Both graph feature sets,100,i-loop,57,1
+Rac19_A3,combined_graph,Both graph feature sets,100,other-complex,18,0
+Rac19_A3,combined_graph,Both graph feature sets,100,uncertain,14,0
+Rac19_A3,combined_graph,Both graph feature sets,99,Bubble,9,0
+Rac19_A3,combined_graph,Both graph feature sets,99,Not-real,1514,239
+Rac19_A3,combined_graph,Both graph feature sets,99,X,50,0
+Rac19_A3,combined_graph,Both graph feature sets,99,Y,76,1
+Rac19_A3,combined_graph,Both graph feature sets,99,i-loop,57,1
+Rac19_A3,combined_graph,Both graph feature sets,99,other-complex,18,0
+Rac19_A3,combined_graph,Both graph feature sets,99,uncertain,14,0
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,100,Bubble,9,0
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,100,Not-real,1514,174
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,100,X,50,0
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,100,Y,76,2
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,100,i-loop,57,1
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,100,other-complex,18,0
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,100,uncertain,14,0
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,99,Bubble,9,1
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,99,Not-real,1514,243
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,99,X,50,0
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,99,Y,76,2
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,99,i-loop,57,1
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,99,other-complex,18,0
+Rac19_A3,ours_graph_gray,Our graph + grayscale features,99,uncertain,14,1
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,100,Bubble,9,0
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,100,Not-real,1514,132
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,100,X,50,0
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,100,Y,76,0
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,100,i-loop,57,0
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,100,other-complex,18,0
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,100,uncertain,14,0
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,99,Bubble,9,0
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,99,Not-real,1514,395
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,99,X,50,0
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,99,Y,76,5
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,99,i-loop,57,0
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,99,other-complex,18,0
+Rac19_A3,v2_graph_gray,v2 graph + our grayscale features,99,uncertain,14,1
+Rac19_A3,v2_shipped,Federico v2 shipped,shipped,Bubble,9,0
+Rac19_A3,v2_shipped,Federico v2 shipped,shipped,Not-real,1514,612
+Rac19_A3,v2_shipped,Federico v2 shipped,shipped,X,50,1
+Rac19_A3,v2_shipped,Federico v2 shipped,shipped,Y,76,9
+Rac19_A3,v2_shipped,Federico v2 shipped,shipped,i-loop,57,2
+Rac19_A3,v2_shipped,Federico v2 shipped,shipped,other-complex,18,0
+Rac19_A3,v2_shipped,Federico v2 shipped,shipped,uncertain,14,0
+Rac19_A3,v2_shipped,Federico v2 shipped,100,Bubble,9,0
+Rac19_A3,v2_shipped,Federico v2 shipped,100,Not-real,1514,39
+Rac19_A3,v2_shipped,Federico v2 shipped,100,X,50,0
+Rac19_A3,v2_shipped,Federico v2 shipped,100,Y,76,0
+Rac19_A3,v2_shipped,Federico v2 shipped,100,i-loop,57,0
+Rac19_A3,v2_shipped,Federico v2 shipped,100,other-complex,18,0
+Rac19_A3,v2_shipped,Federico v2 shipped,100,uncertain,14,0
+Rac19_A3,v2_shipped,Federico v2 shipped,99,Bubble,9,0
+Rac19_A3,v2_shipped,Federico v2 shipped,99,Not-real,1514,146
+Rac19_A3,v2_shipped,Federico v2 shipped,99,X,50,0
+Rac19_A3,v2_shipped,Federico v2 shipped,99,Y,76,1
+Rac19_A3,v2_shipped,Federico v2 shipped,99,i-loop,57,1
+Rac19_A3,v2_shipped,Federico v2 shipped,99,other-complex,18,0
+Rac19_A3,v2_shipped,Federico v2 shipped,99,uncertain,14,0
+Rac19_A3,retain_all,Retain all,100,Bubble,9,0
+Rac19_A3,retain_all,Retain all,100,Not-real,1514,0
+Rac19_A3,retain_all,Retain all,100,X,50,0
+Rac19_A3,retain_all,Retain all,100,Y,76,0
+Rac19_A3,retain_all,Retain all,100,i-loop,57,0
+Rac19_A3,retain_all,Retain all,100,other-complex,18,0
+Rac19_A3,retain_all,Retain all,100,uncertain,14,0
+Rac19_A3,retain_all,Retain all,99,Bubble,9,0
+Rac19_A3,retain_all,Retain all,99,Not-real,1514,0
+Rac19_A3,retain_all,Retain all,99,X,50,0
+Rac19_A3,retain_all,Retain all,99,Y,76,0
+Rac19_A3,retain_all,Retain all,99,i-loop,57,0
+Rac19_A3,retain_all,Retain all,99,other-complex,18,0
+Rac19_A3,retain_all,Retain all,99,uncertain,14,0
+Rac19_A3,resnet18,ResNet18 from other samples,100,Bubble,9,0
+Rac19_A3,resnet18,ResNet18 from other samples,100,Not-real,1514,3
+Rac19_A3,resnet18,ResNet18 from other samples,100,X,50,0
+Rac19_A3,resnet18,ResNet18 from other samples,100,Y,76,0
+Rac19_A3,resnet18,ResNet18 from other samples,100,i-loop,57,0
+Rac19_A3,resnet18,ResNet18 from other samples,100,other-complex,18,0
+Rac19_A3,resnet18,ResNet18 from other samples,100,uncertain,14,0
+Rac19_A3,resnet18,ResNet18 from other samples,99,Bubble,9,1
+Rac19_A3,resnet18,ResNet18 from other samples,99,Not-real,1514,40
+Rac19_A3,resnet18,ResNet18 from other samples,99,X,50,0
+Rac19_A3,resnet18,ResNet18 from other samples,99,Y,76,0
+Rac19_A3,resnet18,ResNet18 from other samples,99,i-loop,57,0
+Rac19_A3,resnet18,ResNet18 from other samples,99,other-complex,18,0
+Rac19_A3,resnet18,ResNet18 from other samples,99,uncertain,14,0
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,100,Bubble,9,1
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,100,Not-real,1514,81
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,100,X,50,0
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,100,Y,76,0
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,100,i-loop,57,0
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,100,other-complex,18,0
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,100,uncertain,14,0
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,99,Bubble,9,1
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,99,Not-real,1514,148
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,99,X,50,0
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,99,Y,76,1
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,99,i-loop,57,0
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,99,other-complex,18,0
+Rac19_A3,ours_plus_resnet,Our graph + ResNet18,99,uncertain,14,1
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,100,Bubble,9,0
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,100,Not-real,1514,7
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,100,X,50,0
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,100,Y,76,0
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,100,i-loop,57,0
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,100,other-complex,18,0
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,100,uncertain,14,0
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,99,Bubble,9,0
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,99,Not-real,1514,77
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,99,X,50,0
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,99,Y,76,0
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,99,i-loop,57,0
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,99,other-complex,18,0
+Rac19_A3,v2_plus_resnet,v2 features refit + ResNet18,99,uncertain,14,1
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,100,Bubble,9,0
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,100,Not-real,1514,21
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,100,X,50,0
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,100,Y,76,0
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,100,i-loop,57,0
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,100,other-complex,18,0
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,100,uncertain,14,0
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,99,Bubble,9,1
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,99,Not-real,1514,286
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,99,X,50,0
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,99,Y,76,1
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,99,i-loop,57,1
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,99,other-complex,18,0
+Rac19_A3,both_plus_resnet,Both graph feature sets + ResNet18,99,uncertain,14,1
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,100,Bubble,9,0
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,100,Not-real,1514,5
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,100,X,50,0
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,100,Y,76,0
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,100,i-loop,57,0
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,100,other-complex,18,0
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,100,uncertain,14,0
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,99,Bubble,9,0
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,99,Not-real,1514,187
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,99,X,50,0
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,99,Y,76,1
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,99,i-loop,57,0
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,99,other-complex,18,0
+Rac19_A3,shipped_plus_resnet,v2 shipped + ResNet18,99,uncertain,14,0
+Rac19_A5,ours_graph,Our graph features,100,Bubble,51,2
+Rac19_A5,ours_graph,Our graph features,100,Not-real,2834,584
+Rac19_A5,ours_graph,Our graph features,100,X,95,1
+Rac19_A5,ours_graph,Our graph features,100,Y,61,0
+Rac19_A5,ours_graph,Our graph features,100,i-loop,173,1
+Rac19_A5,ours_graph,Our graph features,100,other-complex,33,1
+Rac19_A5,ours_graph,Our graph features,100,uncertain,36,1
+Rac19_A5,ours_graph,Our graph features,100,wild-card,3,0
+Rac19_A5,ours_graph,Our graph features,99,Bubble,51,2
+Rac19_A5,ours_graph,Our graph features,99,Not-real,2834,971
+Rac19_A5,ours_graph,Our graph features,99,X,95,1
+Rac19_A5,ours_graph,Our graph features,99,Y,61,0
+Rac19_A5,ours_graph,Our graph features,99,i-loop,173,3
+Rac19_A5,ours_graph,Our graph features,99,other-complex,33,2
+Rac19_A5,ours_graph,Our graph features,99,uncertain,36,2
+Rac19_A5,ours_graph,Our graph features,99,wild-card,3,0
+Rac19_A5,v2_refit,"v2 features, matched learner",100,Bubble,51,0
+Rac19_A5,v2_refit,"v2 features, matched learner",100,Not-real,2834,301
+Rac19_A5,v2_refit,"v2 features, matched learner",100,X,95,0
+Rac19_A5,v2_refit,"v2 features, matched learner",100,Y,61,0
+Rac19_A5,v2_refit,"v2 features, matched learner",100,i-loop,173,2
+Rac19_A5,v2_refit,"v2 features, matched learner",100,other-complex,33,0
+Rac19_A5,v2_refit,"v2 features, matched learner",100,uncertain,36,0
+Rac19_A5,v2_refit,"v2 features, matched learner",100,wild-card,3,0
+Rac19_A5,v2_refit,"v2 features, matched learner",99,Bubble,51,5
+Rac19_A5,v2_refit,"v2 features, matched learner",99,Not-real,2834,980
+Rac19_A5,v2_refit,"v2 features, matched learner",99,X,95,0
+Rac19_A5,v2_refit,"v2 features, matched learner",99,Y,61,1
+Rac19_A5,v2_refit,"v2 features, matched learner",99,i-loop,173,7
+Rac19_A5,v2_refit,"v2 features, matched learner",99,other-complex,33,1
+Rac19_A5,v2_refit,"v2 features, matched learner",99,uncertain,36,4
+Rac19_A5,v2_refit,"v2 features, matched learner",99,wild-card,3,0
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",100,Bubble,51,1
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",100,Not-real,2834,636
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",100,X,95,0
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",100,Y,61,0
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",100,i-loop,173,2
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",100,other-complex,33,0
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",100,uncertain,36,0
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",100,wild-card,3,0
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",99,Bubble,51,2
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",99,Not-real,2834,1128
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",99,X,95,0
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",99,Y,61,0
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",99,i-loop,173,5
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",99,other-complex,33,0
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",99,uncertain,36,2
+Rac19_A5,v2_settings_refit,"v2 features, v2 tree settings",99,wild-card,3,0
+Rac19_A5,combined_graph,Both graph feature sets,100,Bubble,51,1
+Rac19_A5,combined_graph,Both graph feature sets,100,Not-real,2834,363
+Rac19_A5,combined_graph,Both graph feature sets,100,X,95,0
+Rac19_A5,combined_graph,Both graph feature sets,100,Y,61,0
+Rac19_A5,combined_graph,Both graph feature sets,100,i-loop,173,1
+Rac19_A5,combined_graph,Both graph feature sets,100,other-complex,33,0
+Rac19_A5,combined_graph,Both graph feature sets,100,uncertain,36,0
+Rac19_A5,combined_graph,Both graph feature sets,100,wild-card,3,0
+Rac19_A5,combined_graph,Both graph feature sets,99,Bubble,51,4
+Rac19_A5,combined_graph,Both graph feature sets,99,Not-real,2834,1041
+Rac19_A5,combined_graph,Both graph feature sets,99,X,95,0
+Rac19_A5,combined_graph,Both graph feature sets,99,Y,61,0
+Rac19_A5,combined_graph,Both graph feature sets,99,i-loop,173,3
+Rac19_A5,combined_graph,Both graph feature sets,99,other-complex,33,1
+Rac19_A5,combined_graph,Both graph feature sets,99,uncertain,36,5
+Rac19_A5,combined_graph,Both graph feature sets,99,wild-card,3,0
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,100,Bubble,51,1
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,100,Not-real,2834,924
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,100,X,95,1
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,100,Y,61,0
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,100,i-loop,173,3
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,100,other-complex,33,0
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,100,uncertain,36,3
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,100,wild-card,3,0
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,99,Bubble,51,3
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,99,Not-real,2834,1206
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,99,X,95,1
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,99,Y,61,0
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,99,i-loop,173,6
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,99,other-complex,33,1
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,99,uncertain,36,6
+Rac19_A5,ours_graph_gray,Our graph + grayscale features,99,wild-card,3,0
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,100,Bubble,51,1
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,100,Not-real,2834,770
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,100,X,95,0
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,100,Y,61,0
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,100,i-loop,173,3
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,100,other-complex,33,1
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,100,uncertain,36,3
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,100,wild-card,3,0
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,99,Bubble,51,2
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,99,Not-real,2834,1148
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,99,X,95,0
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,99,Y,61,0
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,99,i-loop,173,4
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,99,other-complex,33,1
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,99,uncertain,36,5
+Rac19_A5,v2_graph_gray,v2 graph + our grayscale features,99,wild-card,3,0
+Rac19_A5,v2_shipped,Federico v2 shipped,shipped,Bubble,51,8
+Rac19_A5,v2_shipped,Federico v2 shipped,shipped,Not-real,2834,1058
+Rac19_A5,v2_shipped,Federico v2 shipped,shipped,X,95,2
+Rac19_A5,v2_shipped,Federico v2 shipped,shipped,Y,61,2
+Rac19_A5,v2_shipped,Federico v2 shipped,shipped,i-loop,173,7
+Rac19_A5,v2_shipped,Federico v2 shipped,shipped,other-complex,33,3
+Rac19_A5,v2_shipped,Federico v2 shipped,shipped,uncertain,36,8
+Rac19_A5,v2_shipped,Federico v2 shipped,shipped,wild-card,3,0
+Rac19_A5,v2_shipped,Federico v2 shipped,100,Bubble,51,0
+Rac19_A5,v2_shipped,Federico v2 shipped,100,Not-real,2834,347
+Rac19_A5,v2_shipped,Federico v2 shipped,100,X,95,0
+Rac19_A5,v2_shipped,Federico v2 shipped,100,Y,61,1
+Rac19_A5,v2_shipped,Federico v2 shipped,100,i-loop,173,4
+Rac19_A5,v2_shipped,Federico v2 shipped,100,other-complex,33,0
+Rac19_A5,v2_shipped,Federico v2 shipped,100,uncertain,36,0
+Rac19_A5,v2_shipped,Federico v2 shipped,100,wild-card,3,0
+Rac19_A5,v2_shipped,Federico v2 shipped,99,Bubble,51,5
+Rac19_A5,v2_shipped,Federico v2 shipped,99,Not-real,2834,753
+Rac19_A5,v2_shipped,Federico v2 shipped,99,X,95,2
+Rac19_A5,v2_shipped,Federico v2 shipped,99,Y,61,2
+Rac19_A5,v2_shipped,Federico v2 shipped,99,i-loop,173,5
+Rac19_A5,v2_shipped,Federico v2 shipped,99,other-complex,33,2
+Rac19_A5,v2_shipped,Federico v2 shipped,99,uncertain,36,4
+Rac19_A5,v2_shipped,Federico v2 shipped,99,wild-card,3,0
+Rac19_A5,retain_all,Retain all,100,Bubble,51,0
+Rac19_A5,retain_all,Retain all,100,Not-real,2834,0
+Rac19_A5,retain_all,Retain all,100,X,95,0
+Rac19_A5,retain_all,Retain all,100,Y,61,0
+Rac19_A5,retain_all,Retain all,100,i-loop,173,0
+Rac19_A5,retain_all,Retain all,100,other-complex,33,0
+Rac19_A5,retain_all,Retain all,100,uncertain,36,0
+Rac19_A5,retain_all,Retain all,100,wild-card,3,0
+Rac19_A5,retain_all,Retain all,99,Bubble,51,0
+Rac19_A5,retain_all,Retain all,99,Not-real,2834,0
+Rac19_A5,retain_all,Retain all,99,X,95,0
+Rac19_A5,retain_all,Retain all,99,Y,61,0
+Rac19_A5,retain_all,Retain all,99,i-loop,173,0
+Rac19_A5,retain_all,Retain all,99,other-complex,33,0
+Rac19_A5,retain_all,Retain all,99,uncertain,36,0
+Rac19_A5,retain_all,Retain all,99,wild-card,3,0
+Rac19_A5,resnet18,ResNet18 from other samples,100,Bubble,51,0
+Rac19_A5,resnet18,ResNet18 from other samples,100,Not-real,2834,100
+Rac19_A5,resnet18,ResNet18 from other samples,100,X,95,0
+Rac19_A5,resnet18,ResNet18 from other samples,100,Y,61,0
+Rac19_A5,resnet18,ResNet18 from other samples,100,i-loop,173,0
+Rac19_A5,resnet18,ResNet18 from other samples,100,other-complex,33,0
+Rac19_A5,resnet18,ResNet18 from other samples,100,uncertain,36,0
+Rac19_A5,resnet18,ResNet18 from other samples,100,wild-card,3,0
+Rac19_A5,resnet18,ResNet18 from other samples,99,Bubble,51,0
+Rac19_A5,resnet18,ResNet18 from other samples,99,Not-real,2834,268
+Rac19_A5,resnet18,ResNet18 from other samples,99,X,95,0
+Rac19_A5,resnet18,ResNet18 from other samples,99,Y,61,0
+Rac19_A5,resnet18,ResNet18 from other samples,99,i-loop,173,2
+Rac19_A5,resnet18,ResNet18 from other samples,99,other-complex,33,0
+Rac19_A5,resnet18,ResNet18 from other samples,99,uncertain,36,0
+Rac19_A5,resnet18,ResNet18 from other samples,99,wild-card,3,0
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,100,Bubble,51,0
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,100,Not-real,2834,452
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,100,X,95,0
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,100,Y,61,0
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,100,i-loop,173,1
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,100,other-complex,33,0
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,100,uncertain,36,0
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,100,wild-card,3,0
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,99,Bubble,51,0
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,99,Not-real,2834,819
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,99,X,95,0
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,99,Y,61,0
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,99,i-loop,173,2
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,99,other-complex,33,0
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,99,uncertain,36,2
+Rac19_A5,ours_plus_resnet,Our graph + ResNet18,99,wild-card,3,0
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,100,Bubble,51,1
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,100,Not-real,2834,604
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,100,X,95,0
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,100,Y,61,0
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,100,i-loop,173,1
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,100,other-complex,33,0
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,100,uncertain,36,1
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,100,wild-card,3,0
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,99,Bubble,51,2
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,99,Not-real,2834,732
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,99,X,95,0
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,99,Y,61,0
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,99,i-loop,173,1
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,99,other-complex,33,0
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,99,uncertain,36,1
+Rac19_A5,v2_plus_resnet,v2 features refit + ResNet18,99,wild-card,3,0
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,100,Bubble,51,1
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,100,Not-real,2834,761
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,100,X,95,0
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,100,Y,61,0
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,100,i-loop,173,1
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,100,other-complex,33,0
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,100,uncertain,36,1
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,100,wild-card,3,0
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,99,Bubble,51,1
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,99,Not-real,2834,784
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,99,X,95,0
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,99,Y,61,0
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,99,i-loop,173,1
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,99,other-complex,33,0
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,99,uncertain,36,1
+Rac19_A5,both_plus_resnet,Both graph feature sets + ResNet18,99,wild-card,3,0
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,100,Bubble,51,0
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,100,Not-real,2834,241
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,100,X,95,0
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,100,Y,61,0
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,100,i-loop,173,1
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,100,other-complex,33,0
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,100,uncertain,36,0
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,100,wild-card,3,0
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,99,Bubble,51,2
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,99,Not-real,2834,672
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,99,X,95,0
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,99,Y,61,0
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,99,i-loop,173,2
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,99,other-complex,33,0
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,99,uncertain,36,2
+Rac19_A5,shipped_plus_resnet,v2 shipped + ResNet18,99,wild-card,3,0

@@ -1,0 +1,951 @@
+{
+  "manifest_sha256": "bd3e318f31a6573960d149e4e741497fb105770c1e2bb0936a6d9bc1568c5b1a",
+  "revision": "emdinov1",
+  "cutoffs": [
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole",
+      "rule": "old_margin",
+      "cutoff": 0.9652400922186037,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole",
+      "rule": "real00",
+      "cutoff": 0.9439544004465232,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole",
+      "rule": "real05",
+      "cutoff": 0.9439544004465232,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole",
+      "rule": "real10",
+      "cutoff": 0.9439544004465232,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole",
+      "rule": "real20",
+      "cutoff": 0.8665302061186042,
+      "val_real": 93,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole",
+      "rule": "real50",
+      "cutoff": 0.8259013352708244,
+      "val_real": 93,
+      "val_real_loss_budget": 4,
+      "val_real_flagged": 4
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole",
+      "rule": "real100",
+      "cutoff": 0.7991027278010912,
+      "val_real": 93,
+      "val_real_loss_budget": 9,
+      "val_real_flagged": 9
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace",
+      "rule": "old_margin",
+      "cutoff": 0.9588938654183624,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace",
+      "rule": "real00",
+      "cutoff": 0.9339877521403277,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace",
+      "rule": "real05",
+      "cutoff": 0.9339877521403277,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace",
+      "rule": "real10",
+      "cutoff": 0.9339877521403277,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace",
+      "rule": "real20",
+      "cutoff": 0.9093139028511656,
+      "val_real": 93,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace",
+      "rule": "real50",
+      "cutoff": 0.8356984859629387,
+      "val_real": 93,
+      "val_real_loss_budget": 4,
+      "val_real_flagged": 4
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace",
+      "rule": "real100",
+      "cutoff": 0.7930382187844547,
+      "val_real": 93,
+      "val_real_loss_budget": 9,
+      "val_real_flagged": 9
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_tight",
+      "rule": "old_margin",
+      "cutoff": 0.9518017483538721,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_tight",
+      "rule": "real00",
+      "cutoff": 0.9229438497542897,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_tight",
+      "rule": "real05",
+      "cutoff": 0.9229438497542897,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_tight",
+      "rule": "real10",
+      "cutoff": 0.9229438497542897,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_tight",
+      "rule": "real20",
+      "cutoff": 0.9175857289035577,
+      "val_real": 93,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_tight",
+      "rule": "real50",
+      "cutoff": 0.8575356844534502,
+      "val_real": 93,
+      "val_real_loss_budget": 4,
+      "val_real_flagged": 4
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_tight",
+      "rule": "real100",
+      "cutoff": 0.8086787520103049,
+      "val_real": 93,
+      "val_real_loss_budget": 9,
+      "val_real_flagged": 9
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight",
+      "rule": "old_margin",
+      "cutoff": 0.9494148928917383,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real00",
+      "cutoff": 0.9192491483989568,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real05",
+      "cutoff": 0.9192491483989568,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real10",
+      "cutoff": 0.9192491483989568,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real20",
+      "cutoff": 0.9188349504703931,
+      "val_real": 93,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real50",
+      "cutoff": 0.8783321682790284,
+      "val_real": 93,
+      "val_real_loss_budget": 4,
+      "val_real_flagged": 4
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real100",
+      "cutoff": 0.804029888007173,
+      "val_real": 93,
+      "val_real_loss_budget": 9,
+      "val_real_flagged": 9
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "old_margin",
+      "cutoff": 0.9848118042300236,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real00",
+      "cutoff": 0.9752032189151714,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real05",
+      "cutoff": 0.9752032189151714,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real10",
+      "cutoff": 0.9752032189151714,
+      "val_real": 93,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real20",
+      "cutoff": 0.9736052551726526,
+      "val_real": 93,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real50",
+      "cutoff": 0.9181431354781187,
+      "val_real": 93,
+      "val_real_loss_budget": 4,
+      "val_real_flagged": 4
+    },
+    {
+      "sample": "Rac19_A1",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real100",
+      "cutoff": 0.8396548261590029,
+      "val_real": 93,
+      "val_real_loss_budget": 9,
+      "val_real_flagged": 9
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole",
+      "rule": "old_margin",
+      "cutoff": 0.9784603927034702,
+      "val_real": 225,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole",
+      "rule": "real00",
+      "cutoff": 0.9649765805814882,
+      "val_real": 225,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole",
+      "rule": "real05",
+      "cutoff": 0.9542076354632857,
+      "val_real": 225,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole",
+      "rule": "real10",
+      "cutoff": 0.9437667215923454,
+      "val_real": 225,
+      "val_real_loss_budget": 2,
+      "val_real_flagged": 2
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole",
+      "rule": "real20",
+      "cutoff": 0.8951095321794961,
+      "val_real": 225,
+      "val_real_loss_budget": 4,
+      "val_real_flagged": 4
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole",
+      "rule": "real50",
+      "cutoff": 0.8553941196678004,
+      "val_real": 225,
+      "val_real_loss_budget": 11,
+      "val_real_flagged": 11
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole",
+      "rule": "real100",
+      "cutoff": 0.8111882028728362,
+      "val_real": 225,
+      "val_real_loss_budget": 22,
+      "val_real_flagged": 22
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace",
+      "rule": "old_margin",
+      "cutoff": 0.9999339981629896,
+      "val_real": 225,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace",
+      "rule": "real00",
+      "cutoff": 0.9998911860264814,
+      "val_real": 225,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace",
+      "rule": "real05",
+      "cutoff": 0.9917620658409052,
+      "val_real": 225,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace",
+      "rule": "real10",
+      "cutoff": 0.9802650005684471,
+      "val_real": 225,
+      "val_real_loss_budget": 2,
+      "val_real_flagged": 2
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace",
+      "rule": "real20",
+      "cutoff": 0.9768817770770974,
+      "val_real": 225,
+      "val_real_loss_budget": 4,
+      "val_real_flagged": 4
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace",
+      "rule": "real50",
+      "cutoff": 0.9373745317900098,
+      "val_real": 225,
+      "val_real_loss_budget": 11,
+      "val_real_flagged": 11
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace",
+      "rule": "real100",
+      "cutoff": 0.8612084620243075,
+      "val_real": 225,
+      "val_real_loss_budget": 22,
+      "val_real_flagged": 22
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_tight",
+      "rule": "old_margin",
+      "cutoff": 0.9813408463123314,
+      "val_real": 225,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_tight",
+      "rule": "real00",
+      "cutoff": 0.9696041852932888,
+      "val_real": 225,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_tight",
+      "rule": "real05",
+      "cutoff": 0.9545266116990885,
+      "val_real": 225,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_tight",
+      "rule": "real10",
+      "cutoff": 0.9496136943493432,
+      "val_real": 225,
+      "val_real_loss_budget": 2,
+      "val_real_flagged": 2
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_tight",
+      "rule": "real20",
+      "cutoff": 0.9293708669668795,
+      "val_real": 225,
+      "val_real_loss_budget": 4,
+      "val_real_flagged": 4
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_tight",
+      "rule": "real50",
+      "cutoff": 0.8451815913927591,
+      "val_real": 225,
+      "val_real_loss_budget": 11,
+      "val_real_flagged": 11
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_tight",
+      "rule": "real100",
+      "cutoff": 0.7901882526393215,
+      "val_real": 225,
+      "val_real_loss_budget": 22,
+      "val_real_flagged": 22
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight",
+      "rule": "old_margin",
+      "cutoff": 0.9846307983301129,
+      "val_real": 225,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real00",
+      "cutoff": 0.9749106196455546,
+      "val_real": 225,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real05",
+      "cutoff": 0.8994395011067585,
+      "val_real": 225,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real10",
+      "cutoff": 0.8793317358686413,
+      "val_real": 225,
+      "val_real_loss_budget": 2,
+      "val_real_flagged": 2
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real20",
+      "cutoff": 0.8360133532934119,
+      "val_real": 225,
+      "val_real_loss_budget": 4,
+      "val_real_flagged": 4
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real50",
+      "cutoff": 0.742374396202039,
+      "val_real": 225,
+      "val_real_loss_budget": 11,
+      "val_real_flagged": 11
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real100",
+      "cutoff": 0.6298332043758254,
+      "val_real": 225,
+      "val_real_loss_budget": 22,
+      "val_real_flagged": 22
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "old_margin",
+      "cutoff": 0.9952350000968544,
+      "val_real": 225,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real00",
+      "cutoff": 0.9921680530807142,
+      "val_real": 225,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real05",
+      "cutoff": 0.9752764745285295,
+      "val_real": 225,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real10",
+      "cutoff": 0.9583699488285442,
+      "val_real": 225,
+      "val_real_loss_budget": 2,
+      "val_real_flagged": 2
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real20",
+      "cutoff": 0.9311376480548281,
+      "val_real": 225,
+      "val_real_loss_budget": 4,
+      "val_real_flagged": 4
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real50",
+      "cutoff": 0.795256109679495,
+      "val_real": 225,
+      "val_real_loss_budget": 11,
+      "val_real_flagged": 11
+    },
+    {
+      "sample": "Rac19_A3",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real100",
+      "cutoff": 0.6883736389983226,
+      "val_real": 225,
+      "val_real_loss_budget": 22,
+      "val_real_flagged": 22
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole",
+      "rule": "old_margin",
+      "cutoff": 0.9679122737251762,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole",
+      "rule": "real00",
+      "cutoff": 0.9481750704076118,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole",
+      "rule": "real05",
+      "cutoff": 0.9481750704076118,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole",
+      "rule": "real10",
+      "cutoff": 0.9354282075877364,
+      "val_real": 194,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole",
+      "rule": "real20",
+      "cutoff": 0.8851182015675408,
+      "val_real": 194,
+      "val_real_loss_budget": 3,
+      "val_real_flagged": 3
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole",
+      "rule": "real50",
+      "cutoff": 0.8351866823474874,
+      "val_real": 194,
+      "val_real_loss_budget": 9,
+      "val_real_flagged": 9
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole",
+      "rule": "real100",
+      "cutoff": 0.7727856565967464,
+      "val_real": 194,
+      "val_real_loss_budget": 19,
+      "val_real_flagged": 19
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace",
+      "rule": "old_margin",
+      "cutoff": 0.9999315718117113,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace",
+      "rule": "real00",
+      "cutoff": 0.999887185998359,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace",
+      "rule": "real05",
+      "cutoff": 0.999887185998359,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace",
+      "rule": "real10",
+      "cutoff": 0.9880088242310154,
+      "val_real": 194,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace",
+      "rule": "real20",
+      "cutoff": 0.9726286249477674,
+      "val_real": 194,
+      "val_real_loss_budget": 3,
+      "val_real_flagged": 3
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace",
+      "rule": "real50",
+      "cutoff": 0.9480782791860747,
+      "val_real": 194,
+      "val_real_loss_budget": 9,
+      "val_real_flagged": 9
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace",
+      "rule": "real100",
+      "cutoff": 0.8417705763036527,
+      "val_real": 194,
+      "val_real_loss_budget": 19,
+      "val_real_flagged": 19
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_tight",
+      "rule": "old_margin",
+      "cutoff": 0.9710743032676178,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_tight",
+      "rule": "real00",
+      "cutoff": 0.9426683551394087,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_tight",
+      "rule": "real05",
+      "cutoff": 0.9426683551394087,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_tight",
+      "rule": "real10",
+      "cutoff": 0.8916571345382605,
+      "val_real": 194,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_tight",
+      "rule": "real20",
+      "cutoff": 0.8140951642761187,
+      "val_real": 194,
+      "val_real_loss_budget": 3,
+      "val_real_flagged": 3
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_tight",
+      "rule": "real50",
+      "cutoff": 0.6836380076724894,
+      "val_real": 194,
+      "val_real_loss_budget": 9,
+      "val_real_flagged": 9
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_tight",
+      "rule": "real100",
+      "cutoff": 0.588197934952811,
+      "val_real": 194,
+      "val_real_loss_budget": 19,
+      "val_real_flagged": 19
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight",
+      "rule": "old_margin",
+      "cutoff": 0.984284672663752,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real00",
+      "cutoff": 0.9743512907275204,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real05",
+      "cutoff": 0.9743512907275204,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real10",
+      "cutoff": 0.8964864758704654,
+      "val_real": 194,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real20",
+      "cutoff": 0.8420741935967825,
+      "val_real": 194,
+      "val_real_loss_budget": 3,
+      "val_real_flagged": 3
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real50",
+      "cutoff": 0.7080829244856343,
+      "val_real": 194,
+      "val_real_loss_budget": 9,
+      "val_real_flagged": 9
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight",
+      "rule": "real100",
+      "cutoff": 0.5867818045058159,
+      "val_real": 194,
+      "val_real_loss_budget": 19,
+      "val_real_flagged": 19
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "old_margin",
+      "cutoff": 0.9730459304566362,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real00",
+      "cutoff": 0.9563239574391469,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real05",
+      "cutoff": 0.9563239574391469,
+      "val_real": 194,
+      "val_real_loss_budget": 0,
+      "val_real_flagged": 0
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real10",
+      "cutoff": 0.8931682511358322,
+      "val_real": 194,
+      "val_real_loss_budget": 1,
+      "val_real_flagged": 1
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real20",
+      "cutoff": 0.8508904139014964,
+      "val_real": 194,
+      "val_real_loss_budget": 3,
+      "val_real_flagged": 3
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real50",
+      "cutoff": 0.7541885353054517,
+      "val_real": 194,
+      "val_real_loss_budget": 9,
+      "val_real_flagged": 9
+    },
+    {
+      "sample": "Rac19_A5",
+      "model": "emdino_whole_trace_tight_graph",
+      "rule": "real100",
+      "cutoff": 0.631468421038765,
+      "val_real": 194,
+      "val_real_loss_budget": 19,
+      "val_real_flagged": 19
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "revision": "d6398a297d6624a530629799b30adbaf60d9ce4f",
+  "files_sha256": {
+    "dna2graph/assets/classifier_model.joblib": "ec1668c12b0a942889f2ca1e4aca85dd9fde0ce14da39f5c64a592c606aea384",
+    "dna2graph/core/classification/embeddings.py": "1450108cb8b3dc2187a80e115514418fccd98eb82533d7b6286199eaa627d5d6",
+    "dna2graph/core/classification/classifier.py": "25460641dcb21a7f31e5d2fe703ccf6cc0051264ce48ac80652d1d3a425043b8"
+  },
+  "scikit_learn": "1.4.1.post1",
+  "numpy": "1.26.4",
+  "artifacts": {
+    "threshold": 0.09343252148724451,
+    "target_recall": 0.96,
+    "best_params": {
+      "model__l2_regularization": 0.03,
+      "model__learning_rate": 0.035,
+      "model__max_iter": 120,
+      "model__max_leaf_nodes": 23,
+      "model__min_samples_leaf": 80
+    }
+  },
+  "pipeline": [
+    [
+      "imputer",
+      "SimpleImputer"
+    ],
+    [
+      "model",
+      "HistGradientBoostingClassifier"
+    ]
+  ],
+  "hyperparameters": {
+    "categorical_features": "warn",
+    "class_weight": null,
+    "early_stopping": true,
+    "interaction_cst": null,
+    "l2_regularization": 0.03,
+    "learning_rate": 0.035,
+    "loss": "log_loss",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 120,
+    "max_leaf_nodes": 23,
+    "min_samples_leaf": 80,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "random_state": 42,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "features": 300,
+  "prediction_threads": 1,
+  "prediction_median_seconds": 0.5092482999898493,
+  "wrapper_parity_cases": 23
+}

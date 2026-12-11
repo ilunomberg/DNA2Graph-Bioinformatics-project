@@ -56,6 +56,18 @@ class Cohort:
             raise ValueError("Both binary outcomes are required in every split")
 
 
+def leave_sample_out(cohort):
+    """Use original train/calibration TIFFs from other samples and all TIFFs from the held sample."""
+    samples = np.array([row["sample"] for row in cohort.rows])
+    for sample in sorted(set(samples)):
+        held = np.flatnonzero(samples == sample)
+        roles = [cohort.indices[split][samples[cohort.indices[split]] != sample]
+                 for split in ("train", "validation")]
+        if any(len(np.unique(cohort.y[idx])) != 2 for idx in (*roles, held)):
+            raise ValueError(f"Insufficient binary labels for held-out sample {sample}")
+        yield sample, (*roles, held)
+
+
 def fit_sample(codes, balance, rng):
     """Return local indices and weights based exclusively on the fit partition."""
     is_artifact = codes == NOT_REAL

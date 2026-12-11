@@ -1,0 +1,4 @@
+model,sample,test_candidates,cnn_calls,gpu,batch_size,full_seconds,routed_seconds,flag_agreement,max_routed_probability_change,not_real_flagged,confirmed_real_flagged,ambiguous_flagged
+v2_refit__cnn20__route010,Rac19_A1,7422,218,NVIDIA GeForce RTX 3070 Ti Laptop GPU,64,2.1916604000143707,0.0723243000684306,218,0.0002948992061178046,145,0,0
+v2_refit__cnn20__route010,Rac19_A3,1738,55,NVIDIA GeForce RTX 3070 Ti Laptop GPU,64,0.5264047000091523,0.01609759998973459,55,0.00013304400151603613,14,0,0
+v2_refit__cnn20__route010,Rac19_A5,3286,326,NVIDIA GeForce RTX 3070 Ti Laptop GPU,64,1.049478599918075,0.09834460006095469,326,1.0847095817112518e-05,301,0,0

@@ -11,5 +11,24 @@
 /output/nonlinear-binary-refinement/historical_review_queue.csv
 /output/nonlinear-binary-refinement/protected_test_flags.csv
 
+# Per-TIFF identifiers and reports with original micrographs stay local.
+/output/dna2graph-dinov2/thresholds_by_tiff.csv
+/output/dna2graph-dinov2/timing_by_tiff.csv
+/output/emdino/thresholds_by_tiff.csv
+/output/emdino/timing_by_tiff.csv
+/output/dna2graph-threshold-followup/baseline_by_stitch.csv
+/output/dna2graph-threshold-followup/thresholds_by_stitch.csv
+/output/dna2graph-threshold-followup/stitch_timing.csv
+/output/dna2graph-threshold-followup/upstream_runtime_comparison.csv
+/output/pdf/DNA2Graph-candidate-review-atlas.pdf
+/output/pdf/DNA2Graph-confirmed-retention-followup.pdf
+/output/pdf/DNA2Graph-pilot-discussion-expanded.pdf
+/output/pdf/DNA2Graph-pilot-discussion-report.pdf
+/output/pdf/DNA2Graph-professor-report.pdf
+
+# Local rendering and Python caches.
+/tmp/
+__pycache__/
+
 # macOS metadata
 .DS_Store

@@ -1,0 +1,10 @@
+{
+  "candidates": 12446,
+  "nodes": 205785,
+  "directed_connections": 762214,
+  "summary_features": 65,
+  "workers": 6,
+  "wall_seconds": 15.959411200019531,
+  "sum_worker_seconds": 82.16708960058168,
+  "manifest_sha256": "bd3e318f31a6573960d149e4e741497fb105770c1e2bb0936a6d9bc1568c5b1a"
+}

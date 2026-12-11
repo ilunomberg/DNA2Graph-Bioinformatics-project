@@ -1,0 +1,14 @@
+[
+  {
+    "model": "ours_graph",
+    "candidates": 256,
+    "threads": 1,
+    "median_seconds": 0.9991884001065046
+  },
+  {
+    "model": "v2_graph",
+    "candidates": 256,
+    "threads": 1,
+    "median_seconds": 5.264313800027594
+  }
+]

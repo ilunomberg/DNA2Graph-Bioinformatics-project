@@ -1,0 +1,16 @@
+{
+  "revision": "d6398a297d6624a530629799b30adbaf60d9ce4f",
+  "files_sha256": {
+    "dna2graph/assets/classifier_model.joblib": "ec1668c12b0a942889f2ca1e4aca85dd9fde0ce14da39f5c64a592c606aea384",
+    "dna2graph/core/classification/embeddings.py": "1450108cb8b3dc2187a80e115514418fccd98eb82533d7b6286199eaa627d5d6",
+    "dna2graph/core/classification/classifier.py": "25460641dcb21a7f31e5d2fe703ccf6cc0051264ce48ac80652d1d3a425043b8"
+  },
+  "manifest_sha256": "bd3e318f31a6573960d149e4e741497fb105770c1e2bb0936a6d9bc1568c5b1a",
+  "features": 300,
+  "candidates": 12446,
+  "passes_v2_gate": 12446,
+  "workers": 6,
+  "wall_seconds": 72.07168559997808,
+  "sum_worker_decode_seconds": 14.946010894956999,
+  "sum_worker_feature_seconds": 377.4862684014952
+}

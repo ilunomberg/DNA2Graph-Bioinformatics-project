@@ -1,0 +1,16 @@
+[
+  {
+    "input": "multiscale",
+    "candidates": 1870,
+    "batch": 24,
+    "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+    "median_seconds": 4.975773300044239
+  },
+  {
+    "input": "mask",
+    "candidates": 1870,
+    "batch": 64,
+    "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+    "median_seconds": 0.9388060999335721
+  }
+]
